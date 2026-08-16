@@ -5,6 +5,12 @@
 The skin editor can be opened by first pressing `CTRL + I` and then opening it from the `Window` menu. 
 When a skin is loaded, any changes made to the active stage using the Hierarchy and Inspector windows can be saved using the `Save Changes` option. This will serialize the stage hierachy as it is right now, as well as any components used by that stage. Note that any elements highlighted in red will not be saved, as these currently don't support skinning.
 
+## Hierarchy and Inspector
+
+<img width="1166" height="731" alt="image" src="https://github.com/user-attachments/assets/74871e4d-1b05-4d80-b341-539e459a3205" />
+
+These are the main windows that you interact with to edit the skin. The hierarchy shows each element in the stage, according to its hierarchical relationship. Moving, scaling, or otherwise transforming an element will move its children as well. Elements can be selected in the hierarchy, and then edited from the inspector. The inspector shows all editable properties for the selected element.
+
 ## File structure overview
 Skinning is handled through a few new systems. Skins are located inside the game directory in the `Skins` folder. A skin is built up from a few components, located in these folders:
 - /Layout/*
